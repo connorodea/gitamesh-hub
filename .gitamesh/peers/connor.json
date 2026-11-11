@@ -1,0 +1,11 @@
+{
+  "node": "connor",
+  "hostname": "Connors-MacBook-Pro.local",
+  "agent_id": "",
+  "port": 8790,
+  "lan_ip": "10.0.0.217",
+  "tailscale_ip": null,
+  "lan_daemon_url": "http://10.0.0.217:8790",
+  "tailscale_daemon_url": null,
+  "updated_at": "2026-11-11T07:48:07Z"
+}
