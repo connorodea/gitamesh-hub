@@ -1,0 +1,20 @@
+# Strict secret & local-state protection for connorodea/gitamesh-hub
+.env
+.env.*
+*.env
+*secret*
+*credentials*
+*token*
+*.pem
+*.key
+*.p12
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.pid
+*.log
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
